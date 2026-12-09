@@ -1,4 +1,4 @@
-package com.example.weather_ui
+package com.turanraftamim.weather
 
 import io.flutter.embedding.android.FlutterActivity
 

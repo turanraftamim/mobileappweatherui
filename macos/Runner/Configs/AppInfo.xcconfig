@@ -8,7 +8,7 @@
 PRODUCT_NAME = weather_ui
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.example.weatherUi
+PRODUCT_BUNDLE_IDENTIFIER = com.turanraftamim.weather
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2025 com.example. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2025 turanraftamim. All rights reserved.
